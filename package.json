@@ -1,5 +1,5 @@
 {
-  "name": "my-opentui-project",
+  "name": "opentui-todo-list",
   "module": "src/index.tsx",
   "type": "module",
   "private": true,
